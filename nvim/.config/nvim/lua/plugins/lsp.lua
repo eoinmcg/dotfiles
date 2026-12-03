@@ -15,6 +15,9 @@ return {
         "vue_ls",
         "intelephense",
         "tailwindcss",
+        "pyright",
+        "ruff",
+        "gopls",
       },
     },
     config = function(_, opts)
@@ -39,8 +42,11 @@ return {
       vim.lsp.config("vue_ls", {})
       vim.lsp.config("intelephense", {})
       vim.lsp.config("tailwindcss", {})
+      vim.lsp.config("pyright", {})
+      vim.lsp.config("ruff", {})
+      vim.lsp.config("gopls", {})
 
-      vim.lsp.enable({ "ts_ls", "vue_ls", "intelephense", "tailwindcss" })
+      vim.lsp.enable({ "ts_ls", "vue_ls", "intelephense", "tailwindcss", "pyright", "ruff", "gopls", })
     end,
   },
 }
