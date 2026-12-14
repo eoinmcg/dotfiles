@@ -1,0 +1,1 @@
+ERR 2026-12-14T13:16:23.124 ?.26       vim_mktempdir:3361: tempdir root has invalid permissions (40777): /tmp/nvim.eoin
